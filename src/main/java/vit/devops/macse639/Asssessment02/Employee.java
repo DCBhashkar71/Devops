@@ -8,5 +8,6 @@ public class Employee extends CEO {
 
     public void addEmployee() {
         System.out.println("A new employee 25MCS0014 was added");
+        System.out.println("A new employee 25MCS0014 was added");
     }
 }
